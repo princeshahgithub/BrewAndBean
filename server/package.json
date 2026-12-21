@@ -1,0 +1,16 @@
+{
+  "name": "brewandbean-server",
+  "version": "1.0.0",
+  "description": "Express + MongoDB backend for BrewAndBean",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test validation.test.js",
+    "test:api": "node test-api.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  }
+}
