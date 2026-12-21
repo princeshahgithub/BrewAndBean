@@ -70,3 +70,15 @@ npm run test:api
 - No payment gateway, delivery tracking, or user accounts.
 - Menu and seating images load from Pexels.
 - Capacity conflicts between reservations are not checked.
+
+## Live demo
+
+GitHub Pages demo: https://princeshahgithub.github.io/BrewAndBean/
+
+The demo in `docs/` is a static sample recreation preserving the BrewAndBean UI. Menu, cart, checkout, table reservations, reviews, About Us, and sample Admin work in the browser session. Express, MongoDB, real orders, real bookings, and payment processing do not run on GitHub Pages. UPI is not configured in the demo, Card and Cash are counter payment only, and payment status stays `Unverified`. There is no default admin password.
+
+Validate the demo:
+
+```sh
+node tools/validate-demo.mjs
+```
